@@ -1,15 +1,28 @@
 {
-  "dataset": "XAUUSD 1-Minute (M1) Historical OHLCV Data (Oct 2025 \u2013 Dec 2026)",
+  "dataset": "XAUUSD 1-Minute (M1) Historical OHLCV Data (2025\u20132026)",
   "instrument": "XAUUSD (Spot Gold / US Dollar)",
   "timeframe": "1m (M1)",
   "timezone": "UTC",
   "price_basis": "Bid price (USD per troy ounce, 3 decimals), aggregated from tick-by-tick data",
   "source": "Dukascopy Bank SA tick feed (archived via Touhid-HZ/xauusd-tick-data-2025, Touhid-HZ/xauusd-tick-data-2026, and chijing83105-eng/gold-tick-data)",
-  "generated_at_utc": "2026-12-26 19:33:22",
+  "generated_at_utc": "2026-12-26 19:43:09",
   "coverage": {
-    "from_utc": "2025-10-01 00:00:00",
+    "from_utc": "2025-01-01 23:00:00",
     "to_utc": "2026-12-24 18:43:00",
+    "years": [
+      "2025",
+      "2026"
+    ],
     "months": [
+      "2025-01",
+      "2025-02",
+      "2025-03",
+      "2025-04",
+      "2025-05",
+      "2025-06",
+      "2025-07",
+      "2025-08",
+      "2025-09",
       "2025-10",
       "2025-11",
       "2025-12",
@@ -26,17 +39,17 @@
       "2026-11",
       "2026-12"
     ],
-    "note": "Markets closed on Dec 25, 2026 (Christmas) and Dec 26, 2026 (Saturday); Dec 24, 2026 had early close at 18:43 UTC."
+    "note": "Markets closed on Jan 1, 2025 (until 23:00 UTC), Dec 25, 2025/2026 (Christmas), and Dec 26, 2026 (Saturday); Dec 24, 2026 had early close at 18:43 UTC."
   },
   "totals": {
-    "bars_1m": 437914,
-    "source_ticks": 120809422,
-    "open": 3862.775,
+    "bars_1m": 703293,
+    "source_ticks": 168406343,
+    "open": 2625.098,
     "high": 5596.805,
-    "low": 3426.405,
+    "low": 2614.365,
     "close": 3635.716,
-    "combined_csv": "data/XAUUSD_1m_2025-10_to_2026-12.csv",
-    "combined_csv_bytes": 37173938
+    "combined_csv_gz": "data/XAUUSD_1m_2025-01_to_2026-12.csv.gz",
+    "combined_csv_gz_bytes": 16783942
   },
   "schema": {
     "timestamp": "UTC bar open timestamp (YYYY-MM-DD HH:MM:00)",
@@ -49,10 +62,166 @@
     "ask_volume": "Sum of ask liquidity volume (Dukascopy millions of units)",
     "avg_spread": "Mean (ask - bid) spread during minute (USD/oz)"
   },
+  "yearly": [
+    {
+      "year": "2025",
+      "file": "data/yearly/XAUUSD_1m_2025.csv",
+      "bytes": 30040650,
+      "bars_1m": 354375,
+      "source_ticks": 71403972,
+      "first_bar_utc": "2025-01-01 23:00:00",
+      "last_bar_utc": "2025-12-31 21:58:00",
+      "open": 2625.098,
+      "high": 4549.715,
+      "low": 2614.365,
+      "close": 4318.679,
+      "avg_spread": 0.6345
+    },
+    {
+      "year": "2026",
+      "file": "data/yearly/XAUUSD_1m_2026.csv",
+      "bytes": 29617600,
+      "bars_1m": 348918,
+      "source_ticks": 97002371,
+      "first_bar_utc": "2026-01-01 23:00:00",
+      "last_bar_utc": "2026-12-24 18:43:00",
+      "open": 4323.698,
+      "high": 5596.805,
+      "low": 3426.405,
+      "close": 3635.716,
+      "avg_spread": 0.6873
+    }
+  ],
   "monthly": [
     {
+      "month": "2025-01",
+      "file": "data/monthly/2025/XAUUSD_1m_2025-01.csv",
+      "bytes": 2559958,
+      "bars_1m": 30197,
+      "source_ticks": 5798226,
+      "first_bar_utc": "2025-01-01 23:00:00",
+      "last_bar_utc": "2025-01-31 21:59:00",
+      "open": 2625.098,
+      "high": 2816.935,
+      "low": 2614.365,
+      "close": 2798.085,
+      "avg_spread": 0.5246
+    },
+    {
+      "month": "2025-02",
+      "file": "data/monthly/2025/XAUUSD_1m_2025-02.csv",
+      "bytes": 2327506,
+      "bars_1m": 27440,
+      "source_ticks": 5815774,
+      "first_bar_utc": "2025-02-02 23:03:00",
+      "last_bar_utc": "2025-02-28 21:59:00",
+      "open": 2793.987,
+      "high": 2956.035,
+      "low": 2771.885,
+      "close": 2856.998,
+      "avg_spread": 0.5555
+    },
+    {
+      "month": "2025-03",
+      "file": "data/monthly/2025/XAUUSD_1m_2025-03.csv",
+      "bytes": 2463652,
+      "bars_1m": 29073,
+      "source_ticks": 5394235,
+      "first_bar_utc": "2025-03-02 23:00:00",
+      "last_bar_utc": "2025-03-31 23:59:00",
+      "open": 2855.205,
+      "high": 3127.825,
+      "low": 2855.075,
+      "close": 3120.348,
+      "avg_spread": 0.5433
+    },
+    {
+      "month": "2025-04",
+      "file": "data/monthly/2025/XAUUSD_1m_2025-04.csv",
+      "bytes": 2455406,
+      "bars_1m": 28954,
+      "source_ticks": 6162648,
+      "first_bar_utc": "2025-04-01 00:00:00",
+      "last_bar_utc": "2025-04-30 23:59:00",
+      "open": 3120.265,
+      "high": 3499.915,
+      "low": 2956.125,
+      "close": 3272.545,
+      "avg_spread": 0.6967
+    },
+    {
+      "month": "2025-05",
+      "file": "data/monthly/2025/XAUUSD_1m_2025-05.csv",
+      "bytes": 2550863,
+      "bars_1m": 30087,
+      "source_ticks": 5325454,
+      "first_bar_utc": "2025-05-01 00:00:00",
+      "last_bar_utc": "2025-05-30 20:59:00",
+      "open": 3272.575,
+      "high": 3437.655,
+      "low": 3120.205,
+      "close": 3288.865,
+      "avg_spread": 0.7294
+    },
+    {
+      "month": "2025-06",
+      "file": "data/monthly/2025/XAUUSD_1m_2025-06.csv",
+      "bytes": 2452981,
+      "bars_1m": 28949,
+      "source_ticks": 4752206,
+      "first_bar_utc": "2025-06-01 22:00:00",
+      "last_bar_utc": "2025-06-30 23:59:00",
+      "open": 3298.375,
+      "high": 3451.085,
+      "low": 3244.925,
+      "close": 3312.298,
+      "avg_spread": 0.6072
+    },
+    {
+      "month": "2025-07",
+      "file": "data/monthly/2025/XAUUSD_1m_2025-07.csv",
+      "bytes": 2663586,
+      "bars_1m": 31499,
+      "source_ticks": 4192283,
+      "first_bar_utc": "2025-07-01 00:00:00",
+      "last_bar_utc": "2025-07-31 23:59:00",
+      "open": 3312.249,
+      "high": 3438.655,
+      "low": 3267.955,
+      "close": 3288.355,
+      "avg_spread": 0.5666
+    },
+    {
+      "month": "2025-08",
+      "file": "data/monthly/2025/XAUUSD_1m_2025-08.csv",
+      "bytes": 2450526,
+      "bars_1m": 28971,
+      "source_ticks": 4332294,
+      "first_bar_utc": "2025-08-01 00:00:00",
+      "last_bar_utc": "2025-08-31 23:59:00",
+      "open": 3288.375,
+      "high": 3453.565,
+      "low": 3281.435,
+      "close": 3447.685,
+      "avg_spread": 0.5981
+    },
+    {
+      "month": "2025-09",
+      "file": "data/monthly/2025/XAUUSD_1m_2025-09.csv",
+      "bytes": 2560394,
+      "bars_1m": 30209,
+      "source_ticks": 5823801,
+      "first_bar_utc": "2025-09-01 00:00:00",
+      "last_bar_utc": "2025-09-30 23:59:00",
+      "open": 3447.685,
+      "high": 3871.505,
+      "low": 3436.548,
+      "close": 3862.765,
+      "avg_spread": 0.6075
+    },
+    {
       "month": "2025-10",
-      "file": "data/monthly/XAUUSD_1m_2025-10.csv",
+      "file": "data/monthly/2025/XAUUSD_1m_2025-10.csv",
       "bytes": 2685493,
       "bars_1m": 31620,
       "source_ticks": 9296611,
@@ -66,7 +235,7 @@
     },
     {
       "month": "2025-11",
-      "file": "data/monthly/XAUUSD_1m_2025-11.csv",
+      "file": "data/monthly/2025/XAUUSD_1m_2025-11.csv",
       "bytes": 2322179,
       "bars_1m": 27358,
       "source_ticks": 6537897,
@@ -80,7 +249,7 @@
     },
     {
       "month": "2025-12",
-      "file": "data/monthly/XAUUSD_1m_2025-12.csv",
+      "file": "data/monthly/2025/XAUUSD_1m_2025-12.csv",
       "bytes": 2548876,
       "bars_1m": 30018,
       "source_ticks": 7972543,
@@ -94,7 +263,7 @@
     },
     {
       "month": "2026-01",
-      "file": "data/monthly/XAUUSD_1m_2026-01.csv",
+      "file": "data/monthly/2026/XAUUSD_1m_2026-01.csv",
       "bytes": 2448841,
       "bars_1m": 28828,
       "source_ticks": 9135062,
@@ -108,7 +277,7 @@
     },
     {
       "month": "2026-02",
-      "file": "data/monthly/XAUUSD_1m_2026-02.csv",
+      "file": "data/monthly/2026/XAUUSD_1m_2026-02.csv",
       "bytes": 2327388,
       "bars_1m": 27430,
       "source_ticks": 7538317,
@@ -122,7 +291,7 @@
     },
     {
       "month": "2026-03",
-      "file": "data/monthly/XAUUSD_1m_2026-03.csv",
+      "file": "data/monthly/2026/XAUUSD_1m_2026-03.csv",
       "bytes": 2587986,
       "bars_1m": 30476,
       "source_ticks": 9433371,
@@ -136,7 +305,7 @@
     },
     {
       "month": "2026-04",
-      "file": "data/monthly/XAUUSD_1m_2026-04.csv",
+      "file": "data/monthly/2026/XAUUSD_1m_2026-04.csv",
       "bytes": 2459736,
       "bars_1m": 28977,
       "source_ticks": 7470570,
@@ -150,7 +319,7 @@
     },
     {
       "month": "2026-05",
-      "file": "data/monthly/XAUUSD_1m_2026-05.csv",
+      "file": "data/monthly/2026/XAUUSD_1m_2026-05.csv",
       "bytes": 2447417,
       "bars_1m": 28822,
       "source_ticks": 8330127,
@@ -164,7 +333,7 @@
     },
     {
       "month": "2026-06",
-      "file": "data/monthly/XAUUSD_1m_2026-06.csv",
+      "file": "data/monthly/2026/XAUUSD_1m_2026-06.csv",
       "bytes": 2558106,
       "bars_1m": 30119,
       "source_ticks": 8201406,
@@ -178,7 +347,7 @@
     },
     {
       "month": "2026-07",
-      "file": "data/monthly/XAUUSD_1m_2026-07.csv",
+      "file": "data/monthly/2026/XAUUSD_1m_2026-07.csv",
       "bytes": 2662929,
       "bars_1m": 31379,
       "source_ticks": 7415841,
@@ -192,7 +361,7 @@
     },
     {
       "month": "2026-08",
-      "file": "data/monthly/XAUUSD_1m_2026-08.csv",
+      "file": "data/monthly/2026/XAUUSD_1m_2026-08.csv",
       "bytes": 2467099,
       "bars_1m": 29100,
       "source_ticks": 5170563,
@@ -206,7 +375,7 @@
     },
     {
       "month": "2026-09",
-      "file": "data/monthly/XAUUSD_1m_2026-09.csv",
+      "file": "data/monthly/2026/XAUUSD_1m_2026-09.csv",
       "bytes": 2561622,
       "bars_1m": 30208,
       "source_ticks": 6529992,
@@ -220,7 +389,7 @@
     },
     {
       "month": "2026-10",
-      "file": "data/monthly/XAUUSD_1m_2026-10.csv",
+      "file": "data/monthly/2026/XAUUSD_1m_2026-10.csv",
       "bytes": 2563968,
       "bars_1m": 30240,
       "source_ticks": 6481114,
@@ -234,7 +403,7 @@
     },
     {
       "month": "2026-11",
-      "file": "data/monthly/XAUUSD_1m_2026-11.csv",
+      "file": "data/monthly/2026/XAUUSD_1m_2026-11.csv",
       "bytes": 2443936,
       "bars_1m": 28755,
       "source_ticks": 12458106,
@@ -248,7 +417,7 @@
     },
     {
       "month": "2026-12",
-      "file": "data/monthly/XAUUSD_1m_2026-12.csv",
+      "file": "data/monthly/2026/XAUUSD_1m_2026-12.csv",
       "bytes": 2089342,
       "bars_1m": 24584,
       "source_ticks": 8837902,
