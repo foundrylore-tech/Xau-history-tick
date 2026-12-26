@@ -1,17 +1,18 @@
-# XAUUSD 1-Minute Historical Tick-Derived OHLCV Data (2025–2026)
+# XAUUSD 1-Minute Historical Tick-Derived OHLCV Data (2024–2026)
 
-Clean, organized 1-minute (`M1`) historical market data for **Spot Gold / US Dollar (`XAUUSD`)** covering **January 2025 through December 2026** (UTC), aggregated directly from verified Dukascopy Bank SA tick-by-tick quotes.
+Clean, organized 1-minute (`M1`) historical market data for **Spot Gold / US Dollar (`XAUUSD`)** covering **January 2024 through December 2026** (UTC), aggregated directly from verified Dukascopy Bank SA tick-by-tick quotes.
 
 ## Overview
 
 - **Instrument:** `XAUUSD (Spot Gold / US Dollar)`
 - **Timeframe:** `1m (M1)` (1-minute bars)
 - **Timezone:** `UTC`
-- **Coverage:** `2025-01-01 23:00:00` to `2026-12-24 18:43:00` UTC *(24 months)*
-- **Total 1-Minute Bars:** `703,293`
-- **Source Ticks Aggregated:** `168,406,343`
-- **Price Range (Bid):** `2614.365` – `5596.805` USD/oz
+- **Coverage:** `2024-01-01 23:00:00` to `2026-12-24 18:43:00` UTC *(36 months / 3 years)*
+- **Total 1-Minute Bars:** `1,059,186`
+- **Source Ticks Aggregated:** `224,623,488`
+- **Price Range (Bid):** `1984.088` – `5596.805` USD/oz
 - **Data Sources:** Dukascopy Bank SA historical tick feed via:
+  - [`Touhid-HZ/xauusd-tick-data-2024`](https://github.com/Touhid-HZ/xauusd-tick-data-2024) (Jan–Dec 2024)
   - [`Touhid-HZ/xauusd-tick-data-2025`](https://github.com/Touhid-HZ/xauusd-tick-data-2025) (Jan–Dec 2025)
   - [`Touhid-HZ/xauusd-tick-data-2026`](https://github.com/Touhid-HZ/xauusd-tick-data-2026) (Jan–Dec 23, 2026)
   - [`chijing83105-eng/gold-tick-data`](https://github.com/chijing83105-eng/gold-tick-data) (Dec 24, 2026)
@@ -23,11 +24,13 @@ Xau-history-tick/
 ├── README.md
 ├── DATA_SUMMARY.json
 └── data/
-    ├── XAUUSD_1m_2025-01_to_2026-12.csv.gz   # Full 2-year merged dataset (703,293 rows)
+    ├── XAUUSD_1m_2024-01_to_2026-12.csv.gz   # Full 3-year merged dataset (1,059,186 rows)
     ├── yearly/
+    │   ├── XAUUSD_1m_2024.csv               # Full year 2024 (355,893 rows)
     │   ├── XAUUSD_1m_2025.csv               # Full year 2025 (354,375 rows)
     │   └── XAUUSD_1m_2026.csv               # Full year 2026 (348,918 rows)
     └── monthly/
+        ├── 2024/                            # XAUUSD_1m_2024-01.csv .. 2024-12.csv
         ├── 2025/                            # XAUUSD_1m_2025-01.csv .. 2025-12.csv
         └── 2026/                            # XAUUSD_1m_2026-01.csv .. 2026-12.csv
 ```
@@ -36,20 +39,21 @@ Xau-history-tick/
 
 | Column | Type | Description | Example |
 | --- | --- | --- | --- |
-| `timestamp` | `string` | Bar open time in UTC (`YYYY-MM-DD HH:MM:00`) | `2025-01-01 23:00:00` |
-| `open` | `float` | First bid price in the 1-minute bar (USD/oz) | `2625.195` |
-| `high` | `float` | Highest bid price in the 1-minute bar (USD/oz) | `2625.845` |
-| `low` | `float` | Lowest bid price in the 1-minute bar (USD/oz) | `2624.895` |
-| `close` | `float` | Last bid price in the 1-minute bar (USD/oz) | `2625.435` |
-| `volume` | `int` | Tick count within the minute | `92` |
-| `bid_volume` | `float` | Sum of bid liquidity volume (Dukascopy millions of units) | `0.011040` |
-| `ask_volume` | `float` | Sum of ask liquidity volume (Dukascopy millions of units) | `0.015600` |
-| `avg_spread` | `float` | Mean `(ask - bid)` spread during the minute (USD/oz) | `0.5612` |
+| `timestamp` | `string` | Bar open time in UTC (`YYYY-MM-DD HH:MM:00`) | `2024-01-01 23:00:00` |
+| `open` | `float` | First bid price in the 1-minute bar (USD/oz) | `2062.598` |
+| `high` | `float` | Highest bid price in the 1-minute bar (USD/oz) | `2064.525` |
+| `low` | `float` | Lowest bid price in the 1-minute bar (USD/oz) | `2062.405` |
+| `close` | `float` | Last bid price in the 1-minute bar (USD/oz) | `2064.235` |
+| `volume` | `int` | Tick count within the minute | `71` |
+| `bid_volume` | `float` | Sum of bid liquidity volume (Dukascopy millions of units) | `0.031540` |
+| `ask_volume` | `float` | Sum of ask liquidity volume (Dukascopy millions of units) | `0.031090` |
+| `avg_spread` | `float` | Mean `(ask - bid)` spread during the minute (USD/oz) | `1.5649` |
 
 ## Yearly Summary
 
 | Year | File | Bars (`1m`) | Source Ticks | Open | High | Low | Close | Avg Spread |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| `2024` | `data/yearly/XAUUSD_1m_2024.csv` | 355,893 | 56,217,145 | 2062.598 | 2790.005 | 1984.088 | 2624.255 | 0.3897 |
 | `2025` | `data/yearly/XAUUSD_1m_2025.csv` | 354,375 | 71,403,972 | 2625.098 | 4549.715 | 2614.365 | 4318.679 | 0.6345 |
 | `2026` | `data/yearly/XAUUSD_1m_2026.csv` | 348,918 | 97,002,371 | 4323.698 | 5596.805 | 3426.405 | 3635.716 | 0.6873 |
 
@@ -57,6 +61,18 @@ Xau-history-tick/
 
 | Month | File | Bars (`1m`) | Source Ticks | Open | High | Low | Close | Avg Spread |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| `2024-01` | `data/monthly/2024/XAUUSD_1m_2024-01.csv` | 30,268 | 3,059,497 | 2062.598 | 2078.825 | 2001.755 | 2039.825 | 0.3303 |
+| `2024-02` | `data/monthly/2024/XAUUSD_1m_2024-02.csv` | 28,808 | 2,126,396 | 2039.855 | 2065.348 | 1984.088 | 2044.185 | 0.3296 |
+| `2024-03` | `data/monthly/2024/XAUUSD_1m_2024-03.csv` | 27,649 | 2,733,576 | 2044.165 | 2247.265 | 2038.915 | 2245.885 | 0.3375 |
+| `2024-04` | `data/monthly/2024/XAUUSD_1m_2024-04.csv` | 30,359 | 5,252,627 | 2245.935 | 2431.385 | 2228.395 | 2291.265 | 0.3766 |
+| `2024-05` | `data/monthly/2024/XAUUSD_1m_2024-05.csv` | 31,463 | 5,054,706 | 2291.185 | 2449.985 | 2277.165 | 2326.995 | 0.3907 |
+| `2024-06` | `data/monthly/2024/XAUUSD_1m_2024-06.csv` | 27,567 | 4,639,089 | 2327.425 | 2387.595 | 2286.628 | 2324.825 | 0.3890 |
+| `2024-07` | `data/monthly/2024/XAUUSD_1m_2024-07.csv` | 31,587 | 5,651,582 | 2324.815 | 2483.548 | 2318.395 | 2445.638 | 0.3850 |
+| `2024-08` | `data/monthly/2024/XAUUSD_1m_2024-08.csv` | 30,240 | 5,987,622 | 2445.615 | 2531.558 | 2364.164 | 2502.925 | 0.3957 |
+| `2024-09` | `data/monthly/2024/XAUUSD_1m_2024-09.csv` | 28,945 | 5,121,630 | 2502.435 | 2685.405 | 2471.718 | 2635.595 | 0.3963 |
+| `2024-10` | `data/monthly/2024/XAUUSD_1m_2024-10.csv` | 31,671 | 5,562,067 | 2635.595 | 2790.005 | 2601.734 | 2746.545 | 0.3927 |
+| `2024-11` | `data/monthly/2024/XAUUSD_1m_2024-11.csv` | 28,572 | 5,938,280 | 2746.545 | 2762.048 | 2536.664 | 2649.945 | 0.3944 |
+| `2024-12` | `data/monthly/2024/XAUUSD_1m_2024-12.csv` | 28,764 | 5,090,073 | 2653.075 | 2725.675 | 2582.264 | 2624.255 | 0.4743 |
 | `2025-01` | `data/monthly/2025/XAUUSD_1m_2025-01.csv` | 30,197 | 5,798,226 | 2625.098 | 2816.935 | 2614.365 | 2798.085 | 0.5246 |
 | `2025-02` | `data/monthly/2025/XAUUSD_1m_2025-02.csv` | 27,440 | 5,815,774 | 2793.987 | 2956.035 | 2771.885 | 2856.998 | 0.5555 |
 | `2025-03` | `data/monthly/2025/XAUUSD_1m_2025-03.csv` | 29,073 | 5,394,235 | 2855.205 | 3127.825 | 2855.075 | 3120.348 | 0.5433 |
@@ -87,9 +103,9 @@ Xau-history-tick/
 ```python
 import pandas as pd
 
-# Load full 2025-2026 dataset directly from compressed CSV
+# Load full 2024-2026 dataset directly from compressed CSV
 df = pd.read_csv(
-    "data/XAUUSD_1m_2025-01_to_2026-12.csv.gz",
+    "data/XAUUSD_1m_2024-01_to_2026-12.csv.gz",
     parse_dates=["timestamp"],
     index_col="timestamp",
 )
